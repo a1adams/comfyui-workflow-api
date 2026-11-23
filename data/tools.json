@@ -1,7 +1,7 @@
 {
   "keyword": "comfyui api",
   "title": "ComfyUI API Options: 7 Ways to Serve a Workflow, Compared (2026)",
-  "lastChecked": "2026-11-16",
+  "lastChecked": "2026-11-23",
   "capabilityChecks": [
     {
       "key": "runsYourComfyuiGraph",
@@ -90,11 +90,11 @@
         "gpusHostedForYou": true
       },
       "live": {
-        "stars": 18,
-        "lastPush": "2026-11-16T06:02:24Z",
+        "stars": 19,
+        "lastPush": "2026-11-23T05:20:53Z",
         "latestRelease": "v0.5.0",
         "latestReleaseDate": "2026-10-10",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     },
     {
@@ -125,11 +125,11 @@
         "gpusHostedForYou": true
       },
       "live": {
-        "stars": 463,
+        "stars": 464,
         "lastPush": "2025-09-19T01:52:12Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     },
     {
@@ -195,11 +195,11 @@
         "gpusHostedForYou": true
       },
       "live": {
-        "stars": 749,
+        "stars": 750,
         "lastPush": "2026-09-21T22:37:24Z",
         "latestRelease": "5.11.0",
         "latestReleaseDate": "2026-09-21",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     },
     {
@@ -230,11 +230,11 @@
         "gpusHostedForYou": false
       },
       "live": {
-        "stars": 461,
+        "stars": 462,
         "lastPush": "2026-09-18T15:58:37Z",
         "latestRelease": "1.19.2",
         "latestReleaseDate": "2026-09-18",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     },
     {
@@ -265,11 +265,11 @@
         "gpusHostedForYou": false
       },
       "live": {
-        "stars": 13,
+        "stars": 14,
         "lastPush": "2026-11-16T07:17:50Z",
         "latestRelease": "v0.1.6",
         "latestReleaseDate": "2026-08-19",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     }
   ]
